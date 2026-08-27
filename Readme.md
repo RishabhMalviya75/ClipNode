@@ -135,6 +135,8 @@ Contributions are welcome! Feel free to open an issue or submit a Pull Request t
 ## 👨‍💻 Developer
 
 **Snehal Kushwah**
+Rishabh Malviya
+Rex Mantode
 * GitHub: [@http-snehal](https://github.com/http-snehal)
 * Live Demo: [ClipNode on Render](https://clipnode-yeds.onrender.com)
 
